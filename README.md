@@ -39,6 +39,6 @@ $$ValorFinal = (ValorMoeda \times Cotacao) \times (1 + \frac{Imposto}{100})$$
 --
 ## 🌐 Acesse o site
 
-[Visite o TextilPrint Pro](https://melquiadesmario.github.io/import-calc/)
+[Visite o ImportCalc - Conversor de Insumos Importados](https://melquiadesmario.github.io/import-calc/)
 ---
 Desenvolvido por **Melquíades Mário** - Focado em criar soluções tecnológicas que otimizam processos industriais e financeiros.
