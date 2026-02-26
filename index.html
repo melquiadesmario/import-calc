@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>ImportCalc: Conversor de Insumos</title>
+</head>
+<body>
+    <div class="container">
+        <div class="container-section">
+            <div class="container-title">
+                <h1>IMPORT CALC</h1>
+                <p>Conversor de Insumos</p>
+            </div>
+            <div class="container-input">
+                <label for="inputValue">Valor do Insumo (em USD ou EUR):</label>
+                <input type="number" id="inputValue" placeholder="Digite o valor em USD ou EUR">
+            </div>
+            <div class="container-select">
+                <label for="currencySelect">Selecione a Moeda:</label>
+                <select id="currencySelect">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                </select>
+            </div>
+            <div class="container-input">
+                <label for="input-imposto">Imposto (em %):</label>
+                <input type="number" id="input-imposto" placeholder="Digite o valor do imposto">
+            </div>
+            <div class="container-button">
+                <button onclick="obterCotacoes()">CALCULAR</button>
+            </div>
+        </div>
+        <div id="resultado"></div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
